@@ -1,0 +1,8 @@
+Subject: Meeting Reminder
+
+Hello User Name,
+
+Reminder for tomorrow's project meeting at 10 AM.
+
+Regards,
+Project Manager

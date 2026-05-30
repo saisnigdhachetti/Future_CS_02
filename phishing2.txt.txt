@@ -1,0 +1,11 @@
+Subject: Delivery Failed
+
+Dear Customer,
+
+Your package delivery failed.
+
+Download invoice:
+http://delivery-update[.]com/invoice.zip
+
+Regards,
+Delivery Team

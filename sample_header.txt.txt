@@ -1,0 +1,24 @@
+Delivered-To: [victim@example.com](mailto:victim@example.com)
+Received: by 2002:a05:620a:14d:b0:6b2:4f3f:0 with SMTP id x13csp123456qkj;
+Mon, 27 May 2026 10:15:20 -0700 (PDT)
+X-Received: by 2002:a17:906:4f88:b0:99c:1b2e:1c4d with SMTP id a8mr123456ejy.123.1716826520123;
+Mon, 27 May 2026 10:15:20 -0700 (PDT)
+Return-Path: [support@paypa1.com](mailto:support@paypa1.com)
+Received: from unknownserver.xyz (unknownserver.xyz. [185.100.87.24])
+by mx.google.com with ESMTPS id y12si1234567qkg.123.2026.05.27.10.15.19
+for [victim@example.com](mailto:victim@example.com)
+(version=TLS1_2 cipher=ECDHE-RSA-AES128-GCM-SHA256 bits=128/128);
+Mon, 27 May 2026 10:15:20 -0700 (PDT)
+Received-SPF: fail (google.com: domain of [support@paypa1.com](mailto:support@paypa1.com) does not designate 185.100.87.24 as permitted sender)
+Authentication-Results: mx.google.com;
+spf=fail (google.com: domain of [support@paypa1.com](mailto:support@paypa1.com) does not designate 185.100.87.24 as permitted sender)
+dkim=none;
+dmarc=fail
+From: "PayPal Security" [support@paypa1.com](mailto:support@paypa1.com)
+Reply-To: [attacker@malicious.ru](mailto:attacker@malicious.ru)
+To: [victim@example.com](mailto:victim@example.com)
+Subject: Urgent Account Verification
+Date: Mon, 27 May 2026 10:15:18 -0700
+Message-ID: [1234567890@unknownserver.xyz](mailto:1234567890@unknownserver.xyz)
+MIME-Version: 1.0
+Content-Type: text/plain; charset="UTF-8"

@@ -1,0 +1,13 @@
+Subject: Urgent Account Verification
+
+Dear User,
+
+We noticed suspicious activity on your account.
+
+Verify immediately:
+http://secure-login-verify[.]com
+
+Failure to verify within 24 hours will result in account suspension.
+
+Regards,
+Security Team
